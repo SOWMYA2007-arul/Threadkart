@@ -1,0 +1,222 @@
+# Gold demand groups for search-query clustering. Written by the developer (an AI coding assistant)
+# BEFORE the grouping code, following one policy:
+#   a group = what a sourcing manager would source as one thing:
+#   fabric identity (craft or fabric name, else fibre/blend) + design (print/pattern) + special property (organic, ...).
+#   Colour, garment, occasion, price and weight are facets, not separate groups.
+# Format: one "## group name" line, then one query per line.
+## floral cotton
+floral cotton fabric
+cotton flower print
+flower printed cotton material
+floral print cotton
+cotton floral kurti fabric
+phool print suti kapda
+florel cotton
+floral cotton for summer dress
+cotton with flowers print
+blue floral cotton
+## floral prints (any fabric)
+printed floral dress material
+floral print fabric
+flower print
+floral fabric online
+flowery print material
+floral design cloth
+## cotton linen blend
+cotton linen
+linen cotton blend
+cotton linen fabric
+linen cotton mix fabric
+cotlin fabric
+cotton linen blend for shirts
+kotton linen
+cotton and linen
+## cotton (plain fibre)
+cotton fabric
+pure cotton cloth
+suti kapda
+cotton material per meter
+100 percent cotton
+cotton for kurti
+white cotton fabric
+soft cotton
+cottn fabric
+## silk
+silk material
+pure silk fabric
+silk cloth
+resham kapda
+silk fabric per meter
+slik fabric
+silk for saree
+red silk
+## sustainable cotton (organic / eco)
+organic cotton
+organic cotton fabric
+organic cotton for baby clothes
+certified organic cotton
+organic cotton cloth
+orgainc cotton
+gots organic cotton
+eco friendly cotton
+sustainable cotton fabric
+environment friendly cotton cloth
+## bamboo
+bamboo fabric
+bamboo fibre cloth
+bamboo fabric for towels
+bambo fabric
+bamboo material
+## tencel / lyocell
+tencel fabric
+lyocell fabric
+tencel lyocell
+tencel for shirts
+lyocel material
+## hemp
+hemp fabric
+hemp cloth
+hemp material online
+## banarasi
+banarasi silk saree
+banarsi silk
+benarasi saree fabric
+banaras silk
+varanasi silk saree
+banarasi brocade
+pure banarasi fabric
+## chikankari
+chikankari fabric
+lucknowi chikan
+chikankari kurta material
+chikan work fabric
+chikenkari cotton
+## georgette
+georgette fabric
+jorjet
+georgette material for saree
+pure georgette
+georgett dupatta fabric
+black georgette
+## floral georgette
+floral georgette
+georgette flower print
+floral print georgette saree fabric
+## chiffon
+chiffon fabric
+shiffon
+chiffon saree material
+chifon dupatta
+## linen
+linen fabric
+pure linen
+linen for shirts
+lenin shirting
+linen material per metre
+flax fabric
+## rayon / viscose
+rayon fabric
+viscose material
+rayon cloth
+modal fabric
+viscose rayon
+## denim
+denim fabric
+denim material for jeans
+denim cloth
+blue denim
+## velvet
+velvet fabric
+velvet for winter
+velvet material for blouse
+velvat fabric
+## kalamkari
+kalamkari print
+kalamkari cotton
+kalamkari fabric
+kalamkari dupatta material
+## ajrakh
+ajrakh print
+ajrakh cotton fabric
+ajrakh block print
+ajrak fabric
+## bandhani
+bandhani fabric
+bandhej print
+bandhani dupatta
+bandini material
+## ikat
+ikat fabric
+ikat cotton
+pochampally ikat
+## block print (generic)
+hand block print fabric
+block printed cotton
+jaipuri block print
+sanganeri print
+## khadi
+khadi fabric
+khadi cotton
+khaadi cloth
+handspun khadi
+## mulmul
+mulmul cotton
+malmal fabric
+mulmul for summer
+soft mulmul
+## striped
+striped fabric
+stripes material
+stripe print cloth
+pinstripe fabric
+## striped cotton shirting
+striped cotton shirting
+cotton stripes for shirt
+striped cotton
+## checks
+checked fabric
+checks material
+gingham check
+plaid fabric
+## polka dots
+polka dot fabric
+dotted print fabric
+polka dots material
+## embroidered
+embroidered fabric
+embroidery work cloth
+aari work fabric
+## blackout curtain fabric
+blackout fabric
+blackout curtain material
+black out curtain cloth
+## kurta fabric (any)
+kurti fabric
+material for kurtis
+kurta cloth
+fabric for kurta stitching
+## red (any fabric)
+red fabric
+maroon cloth
+red colour material
+## satin
+satin fabric
+satin silk
+satin material for nightwear
+## crepe
+crepe fabric
+crepe material
+french crepe
+## net
+net fabric
+net material for lehenga
+soft net
+## wool
+woollen fabric
+wool material for coat
+pashmina fabric
+tweed fabric
+## kanjivaram
+kanjivaram silk
+kanchipuram saree fabric
+kanjeevaram silk

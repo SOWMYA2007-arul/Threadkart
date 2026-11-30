@@ -1,0 +1,15 @@
+DROP TABLE IF EXISTS demand_opportunities;
+DROP TABLE IF EXISTS demand_runs;
+DELETE FROM demand_aggregates WHERE scope = 'ALL';
+ALTER TABLE demand_aggregates DROP CONSTRAINT IF EXISTS demand_aggregates_unmet_chk;
+ALTER TABLE demand_aggregates DROP CONSTRAINT demand_aggregates_unique;
+ALTER TABLE demand_aggregates ADD CONSTRAINT demand_aggregates_unique UNIQUE (grain, period_start, cluster_id);
+ALTER TABLE demand_aggregates DROP COLUMN trend_p, DROP COLUMN unique_unmet, DROP COLUMN unmet_count, DROP COLUMN scope;
+DROP TYPE IF EXISTS demand_scope;
+DROP INDEX IF EXISTS query_clusters_key_uq;
+ALTER TABLE query_clusters DROP COLUMN method, DROP COLUMN cluster_key;
+DROP FUNCTION IF EXISTS search_is_unmet(search_type, integer, jsonb);
+DROP INDEX IF EXISTS search_events_unclustered_idx;
+DROP INDEX IF EXISTS search_events_cluster_idx;
+ALTER TABLE search_events DROP COLUMN cluster_id;
+ALTER TABLE search_queries DROP COLUMN attributes;

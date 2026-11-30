@@ -1,0 +1,25 @@
+{
+  "about": "Fixed text queries for Option 2A (keyword vs keyword + visual). A result counts as relevant when it meets EVERY listed condition: category (the product's category or its parent), pattern, colour (any active variant's colour family), nameAny (word in the product name). Relevance comes from catalogue attributes, so a mislabelled product (e.g. a striped tee stored as SOLID) is judged by its label.",
+  "queries": [
+    { "id": "d01", "kind": "descriptive", "q": "pink dress with small flowers", "relevant": { "category": ["dresses"], "pattern": ["FLORAL"], "colour": ["PINK"] } },
+    { "id": "d02", "kind": "descriptive", "q": "checked wrap dress", "relevant": { "category": ["dresses"], "pattern": ["CHECKS"] } },
+    { "id": "d03", "kind": "descriptive", "q": "black dress", "relevant": { "category": ["dresses"], "colour": ["BLACK"] } },
+    { "id": "d04", "kind": "descriptive", "q": "striped shirt", "relevant": { "pattern": ["STRIPES"] } },
+    { "id": "d05", "kind": "descriptive", "q": "red saree with gold border", "relevant": { "category": ["sarees", "saree-materials"], "colour": ["RED"] } },
+    { "id": "d06", "kind": "descriptive", "q": "blue floral fabric", "relevant": { "pattern": ["FLORAL"], "colour": ["BLUE"] } },
+    { "id": "d07", "kind": "descriptive", "q": "green kurti", "relevant": { "category": ["kurtis"], "colour": ["GREEN"] } },
+    { "id": "d08", "kind": "descriptive", "q": "polka dot top", "relevant": { "pattern": ["POLKA"] } },
+    { "id": "d09", "kind": "descriptive", "q": "paisley print", "relevant": { "pattern": ["PAISLEY"] } },
+    { "id": "d10", "kind": "descriptive", "q": "yellow cotton nighty", "relevant": { "category": ["nighties", "nightwear"], "colour": ["YELLOW"] } },
+    { "id": "d11", "kind": "descriptive", "q": "embroidered blouse", "relevant": { "category": ["blouses"], "pattern": ["EMBROIDERED"] } },
+    { "id": "d12", "kind": "descriptive", "q": "long dress with puff sleeves", "relevant": { "category": ["dresses"] } },
+    { "id": "d13", "kind": "descriptive", "q": "lehenga in red colour", "relevant": { "category": ["lehenga-cholis"], "colour": ["RED"] } },
+    { "id": "d14", "kind": "descriptive", "q": "blue saree", "relevant": { "category": ["sarees", "saree-materials"], "colour": ["BLUE"] } },
+    { "id": "n01", "kind": "named textile", "q": "banarasi silk", "relevant": { "category": ["silk-banarasi"] } },
+    { "id": "n02", "kind": "named textile", "q": "chikankari kurta", "relevant": { "nameAny": ["chikankari"] } },
+    { "id": "n03", "kind": "named textile", "q": "khadi cotton", "relevant": { "category": ["cotton-khadi"] } },
+    { "id": "n04", "kind": "named textile", "q": "lehenga", "relevant": { "category": ["lehenga-cholis"] } },
+    { "id": "n05", "kind": "named textile", "q": "tussar silk", "relevant": { "category": ["silk-tussar"] } },
+    { "id": "n06", "kind": "named textile", "q": "kalamkari", "relevant": { "nameAny": ["kalamkari"] } }
+  ]
+}

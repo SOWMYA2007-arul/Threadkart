@@ -1,0 +1,19 @@
+{
+  "name": "@threadkart/e2e",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "e2e": "playwright test",
+    "e2e:report": "playwright show-report",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint ."
+  },
+  "devDependencies": {
+    "@playwright/test": "1.63.0",
+    "@types/node": "24.x",
+    "@types/pg": "8.23.1",
+    "pg": "8.23.1",
+    "@threadkart/shared": "0.1.0"
+  }
+}

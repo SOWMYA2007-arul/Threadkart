@@ -1,0 +1,1 @@
+DROP MATERIALIZED VIEW IF EXISTS product_popularity;

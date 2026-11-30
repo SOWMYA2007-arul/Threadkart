@@ -1,0 +1,42 @@
+﻿ThreadKart local audit  2026-11-27T14:25:10
+Root: C:\Users\Sowmya A\OneDrive\Desktop\new_2\threadkart-real-photos-working-folder (1)\threadkart
+
+== 1. File manifest ==
+Files hashed: 1501  ->  threadkart-local-manifest.txt
+No .git folder (not a git repository).
+.env present: True  (contents not read)
+
+== 2. Real photographs ==
+database\seeds\photos exists: 374 image file(s)
+CREDITS.json entries: 374   (last modified 2026-11-22T02:49:36)
+database\seeds\images (generated illustrations): 683 file(s)
+
+== 3. Database (SELECT only, read-only session) ==
+threadkart-db: Up 7 days (healthy)   (user=threadkart db=threadkart)
+  products = 261
+  products_active = 252
+  product_images = 619
+  product_images_active_products = 610
+  categories = 48
+  sellers = 26
+  collections = 6
+  image_embedding_failures = 619
+  migration = 0001 0001_initial_schema
+  migration = 0002 0002_auth_session_rotation
+  migration = 0003 0003_catalogue_discovery
+  migration = 0004 0004_commerce
+  migration = 0005 0005_dashboards
+  migration = 0006 0006_image_search
+  migration = 0007 0007_demand_intelligence
+  migration = 0008 0008_forecasting
+  migration = 0009 0009_listing_performance
+  migration = 0010 0010_variant_sizes
+  migration = 0011 0011_demand_score_range
+  migration = 0012 0012_delivery_estimates
+  pgvector = 0.8.7
+  indexes_on_image_embeddings = image_embeddings_clip_hnsw, image_embeddings_fabric_hnsw, image_embeddings_pkey, image_embeddings_product_idx, image_embeddings_unique
+  image_url_kind[local-upload] = 1
+  image_url_kind[seed] = 618
+
+== 4. AI service Python environment ==
+ai-service\.venv not found.

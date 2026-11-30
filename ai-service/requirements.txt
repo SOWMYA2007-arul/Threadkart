@@ -1,0 +1,15 @@
+# ThreadKart AI service: core (Phase 5). Install with:  pip install -r requirements.txt
+fastapi==0.165.0
+uvicorn==0.54.0
+pydantic==2.14.4
+pydantic-settings==2.16.3
+psycopg[binary,pool]==3.3.9
+httpx==0.28.1
+numpy==2.5.5
+pillow==13.0.0
+python-multipart==0.0.34
+google-genai==3.6.1
+# Phase 9: forecasting (gradient boosting, ridge regression, robust trend)
+xgboost==3.4.1
+scikit-learn==1.9.1
+scipy==1.18.1

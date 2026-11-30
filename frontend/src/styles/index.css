@@ -1,0 +1,80 @@
+@import 'tailwindcss';
+
+/*
+ * ThreadKart visual identity
+ * Palette taken from traditional Indian dyes:
+ *   neel (indigo), madder (alizarin red), haldi (turmeric), on unbleached cotton (cream).
+ * Display type: Fraunces (a soft serif with character). Body/UI: Manrope.
+ */
+@theme {
+  --font-display: 'Fraunces Variable', Georgia, serif;
+  --font-sans: 'Manrope Variable', system-ui, sans-serif;
+
+  --color-cream: #faf6ef;
+  --color-cream-200: #f3ecdf;
+  --color-line: #e7dfd2;
+  --color-ink: #1c1b1a;
+  --color-muted: #6b645b;
+
+  --color-neel-50: #eef0f8;
+  --color-neel-100: #d9ddef;
+  --color-neel-200: #b3bbdf;
+  --color-neel-400: #5b6aa8;
+  --color-neel-600: #2f3d7a;
+  --color-neel-800: #1f2a5a;
+  --color-neel-900: #151d40;
+
+  --color-madder-50: #fbeeea;
+  --color-madder-100: #f5d6cd;
+  --color-madder-500: #c9573b;
+  --color-madder-600: #b5452b;
+  --color-madder-700: #933520;
+
+  --color-haldi-50: #fdf5e3;
+  --color-haldi-100: #f9e6b8;
+  --color-haldi-400: #e5ad3a;
+  --color-haldi-500: #d99a1e;
+  --color-haldi-700: #9a6a0c;
+
+  --color-leaf-50: #edf6ef;
+  --color-leaf-600: #2f7a4b;
+  --color-leaf-700: #23603a;
+
+  --radius-card: 14px;
+  --shadow-card: 0 1px 2px rgb(28 27 26 / 0.04), 0 6px 20px -8px rgb(28 27 26 / 0.12);
+}
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+  }
+  body {
+    @apply bg-cream font-sans text-ink;
+  }
+  h1, h2, h3 {
+    @apply font-display tracking-tight;
+    font-optical-sizing: auto;
+  }
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-neel-600;
+  }
+}
+
+@utility weave {
+  /* Woven-cloth texture: warp and weft lines crossing. Used on hero and auth panels. */
+  background-image:
+    repeating-linear-gradient(0deg, rgb(255 255 255 / 0.06) 0 2px, transparent 2px 9px),
+    repeating-linear-gradient(90deg, rgb(255 255 255 / 0.06) 0 2px, transparent 2px 9px);
+}
+
+@utility selvedge {
+  /* The striped finished edge of a fabric bolt: a thin brand accent bar. */
+  background-image: repeating-linear-gradient(90deg, var(--color-madder-600) 0 18px, var(--color-haldi-500) 18px 26px, var(--color-neel-800) 26px 44px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

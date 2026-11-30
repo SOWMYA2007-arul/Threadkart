@@ -1,0 +1,51 @@
+# secrets
+.env
+.env.*
+!.env.example
+!.env.production.example
+
+# node
+node_modules/
+dist/
+build/
+coverage/
+*.log
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+
+# ML artefacts (store in releases/object storage, not git)
+ai-service/models/
+ai-service/data/raw/
+*.pt
+*.onnx
+*.pkl
+
+# editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# test output
+playwright-report/
+test-results/
+
+# uploaded files in local development
+backend/uploads/
+
+# End-to-end test output
+e2e/test-results/
+e2e/playwright-report/
+
+# Database backups written by the production stack (never commit them: they contain personal data)
+backups/
+
+# Openverse photos (not ours, CC BY credits; hidden 30 Nov 2026). Never commit them.
+database/seeds/photos/
+database/seeds/openverse-photos-hidden/

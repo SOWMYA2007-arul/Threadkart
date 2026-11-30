@@ -1,0 +1,8 @@
+line-length = 160
+target-version = "py312"
+
+[lint]
+select = ["E", "F", "W", "B", "UP", "I"]
+# B008: FastAPI's File()/Depends() defaults are the documented idiom.
+# E501: the evaluation report template contains long Markdown lines.
+ignore = ["B008", "E501"]

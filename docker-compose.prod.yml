@@ -1,0 +1,129 @@
+# ThreadKart production stack: one VM, Docker Compose, Caddy for HTTPS.
+#
+#   cp .env.production.example .env.production   # fill it in (never commit it)
+#   docker compose --env-file .env.production -f docker-compose.prod.yml pull
+#   docker compose --env-file .env.production -f docker-compose.prod.yml up -d
+#
+# Images come from GitHub Container Registry (built by CI on every push to main). To build them
+# on the server instead, add `--build` to `up`. See docs/DEPLOYMENT.md for the full guide.
+#
+# Only the web container publishes ports (80/443). The database, API and AI service are reachable
+# only on the internal network.
+
+name: threadkart
+
+x-logging: &logging
+  driver: json-file
+  options: { max-size: "10m", max-file: "5" }
+
+x-database-url: &database-url "postgresql://${POSTGRES_USER:?set POSTGRES_USER}:${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD}@db:5432/${POSTGRES_DB:?set POSTGRES_DB}"
+
+x-backend: &backend
+  image: ${IMAGE_PREFIX:-ghcr.io/your-github-user/threadkart}-backend:${IMAGE_TAG:-latest}
+  build: { context: ., dockerfile: backend/Dockerfile }
+  env_file: .env.production
+  logging: *logging
+
+services:
+  db:
+    image: pgvector/pgvector:pg17
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB}
+      POSTGRES_USER: ${POSTGRES_USER}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+    logging: *logging
+
+  # One-off: applies pending migrations, then exits. Every `up` runs it before the API starts.
+  migrate:
+    <<: *backend
+    command: ["node", "dist/scripts/migrate.js", "up"]
+    environment:
+      DATABASE_URL: *database-url
+    depends_on:
+      db: { condition: service_healthy }
+    restart: "no"
+
+  backend:
+    <<: *backend
+    restart: unless-stopped
+    environment:
+      NODE_ENV: production
+      BACKEND_PORT: "4000"
+      DATABASE_URL: *database-url
+      TRUST_PROXY: "1" # Caddy is the single proxy hop in front of the API
+      AI_SERVICE_URL: http://ai:8000
+    depends_on:
+      db: { condition: service_healthy }
+      migrate: { condition: service_completed_successfully }
+
+  ai:
+    image: ${IMAGE_PREFIX:-ghcr.io/your-github-user/threadkart}-ai:${IMAGE_TAG:-latest}
+    build:
+      context: ai-service
+      args: { ML: "${AI_ML:-true}" }
+    restart: unless-stopped
+    env_file: .env.production
+    environment:
+      NODE_ENV: production
+      DATABASE_URL: *database-url
+      AI_HOST: 0.0.0.0
+      AI_PORT: "8000"
+      MEDIA_BASE_URL: http://backend:4000
+      VECTOR_STORE: pgvector
+    volumes:
+      - models:/models # CLIP / sentence-transformer weights, downloaded once
+    depends_on:
+      db: { condition: service_healthy }
+      migrate: { condition: service_completed_successfully }
+    logging: *logging
+
+  web:
+    image: ${IMAGE_PREFIX:-ghcr.io/your-github-user/threadkart}-web:${IMAGE_TAG:-latest}
+    build: { context: ., dockerfile: frontend/Dockerfile }
+    restart: unless-stopped
+    environment:
+      SITE_ADDRESS: ${SITE_ADDRESS:?set SITE_ADDRESS (your domain)}
+      ACME_EMAIL: ${ACME_EMAIL:?set ACME_EMAIL}
+    ports:
+      - "80:80"
+      - "443:443"
+      - "443:443/udp" # HTTP/3
+    volumes:
+      - caddy_data:/data # certificates: keep this volume
+      - caddy_config:/config
+    depends_on:
+      backend: { condition: service_healthy }
+    logging: *logging
+
+  # Daily pg_dump with retention and verification (deploy/backup/backup.sh).
+  backup:
+    image: pgvector/pgvector:pg17 # same major version as the server, so pg_dump matches
+    restart: unless-stopped
+    entrypoint: ["/scripts/backup.sh"]
+    environment:
+      PGHOST: db
+      PGUSER: ${POSTGRES_USER}
+      PGPASSWORD: ${POSTGRES_PASSWORD}
+      PGDATABASE: ${POSTGRES_DB}
+      BACKUP_INTERVAL_HOURS: ${BACKUP_INTERVAL_HOURS:-24}
+      BACKUP_KEEP: ${BACKUP_KEEP:-14}
+    volumes:
+      - ./deploy/backup:/scripts:ro
+      - ${BACKUP_DIR:-./backups}:/backups
+    depends_on:
+      db: { condition: service_healthy }
+    logging: *logging
+
+volumes:
+  pgdata:
+  models:
+  caddy_data:
+  caddy_config:

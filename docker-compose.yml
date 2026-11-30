@@ -1,0 +1,25 @@
+# ThreadKart local development infrastructure: just the database.
+# The backend, frontend and AI service run natively during development (npm run dev:*,
+# python -m core.serve). The full containerised stack is docker-compose.prod.yml.
+services:
+  db:
+    image: pgvector/pgvector:pg17
+    container_name: threadkart-db
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-threadkart}
+      POSTGRES_USER: ${POSTGRES_USER:-threadkart}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env}
+    ports:
+      - "${POSTGRES_PORT:-5432}:5432"
+    volumes:
+      - threadkart_pgdata:/var/lib/postgresql/data
+      # Schema is applied by `npm run db:migrate` (tracked in schema_migrations), not by initdb.
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+volumes:
+  threadkart_pgdata:

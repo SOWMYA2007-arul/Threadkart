@@ -1,0 +1,41 @@
+{
+  "name": "threadkart",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "shared",
+    "backend",
+    "frontend",
+    "e2e"
+  ],
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "build:shared": "npm run build -w @threadkart/shared",
+    "dev:backend": "npm run build:shared && npm run dev -w @threadkart/backend",
+    "dev:frontend": "npm run build:shared && npm run dev -w @threadkart/frontend",
+    "db:migrate": "npm run db:migrate -w @threadkart/backend",
+    "db:rollback": "npm run db:rollback -w @threadkart/backend",
+    "db:status": "npm run db:status -w @threadkart/backend",
+    "create-admin": "npm run create-admin -w @threadkart/backend",
+    "typecheck": "npm run build:shared && npm run typecheck --workspaces --if-present",
+    "lint": "npm run lint --workspaces --if-present",
+    "test": "npm run build:shared && npm run test --workspaces --if-present",
+    "build": "npm run build:shared && npm run build -w @threadkart/backend && npm run build -w @threadkart/frontend",
+    "db:seed": "npm run db:seed -w @threadkart/backend --",
+    "demand:simulate": "npm run demand:simulate -w @threadkart/backend",
+    "export-vocab": "npm run build -w shared && tsx backend/scripts/export-vocab.ts",
+    "e2e": "npm run e2e -w @threadkart/e2e --",
+    "demo:reset": "npm run demo:reset -w @threadkart/backend --",
+    "photos:fetch": "npm run photos:fetch -w @threadkart/backend --",
+    "samples:stylefind": "npm run samples:stylefind -w @threadkart/backend --"
+  },
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "eslint": "10.15.0",
+    "prettier": "3.10.1",
+    "typescript": "6.0.3",
+    "typescript-eslint": "8.73.0"
+  }
+}

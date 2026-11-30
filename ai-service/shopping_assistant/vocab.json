@@ -1,0 +1,99 @@
+{
+  "materials": [
+    "COTTON",
+    "SILK",
+    "LINEN",
+    "POLYESTER",
+    "VISCOSE",
+    "WOOL"
+  ],
+  "patterns": [
+    "SOLID",
+    "FLORAL",
+    "ETHNIC",
+    "PAISLEY",
+    "GEOMETRIC",
+    "ABSTRACT",
+    "STRIPES",
+    "CHECKS",
+    "POLKA",
+    "EMBROIDERED"
+  ],
+  "colourFamilies": [
+    "RED",
+    "PINK",
+    "ORANGE",
+    "YELLOW",
+    "GREEN",
+    "BLUE",
+    "PURPLE",
+    "BROWN",
+    "BEIGE",
+    "WHITE",
+    "GREY",
+    "BLACK",
+    "GOLD",
+    "MULTI"
+  ],
+  "usageTags": [
+    "KURTA",
+    "DRESS",
+    "SHIRT",
+    "TROUSER",
+    "SAREE",
+    "SAREE_BLOUSE",
+    "BLOUSE",
+    "LEHENGA",
+    "DUPATTA",
+    "SALWAR_SUIT",
+    "TOP",
+    "PALAZZO",
+    "JACKET",
+    "BLAZER",
+    "SUIT",
+    "KIDSWEAR",
+    "LINING",
+    "UNIFORM",
+    "SCARF",
+    "CURTAIN",
+    "SOFA",
+    "CHAIR",
+    "CUSHION",
+    "BEDSHEET",
+    "DUVET_COVER",
+    "PILLOW_COVER"
+  ],
+  "occasionTags": [
+    "CASUAL",
+    "FORMAL",
+    "FESTIVE",
+    "BRIDAL",
+    "PARTY",
+    "HOME"
+  ],
+  "weaveTypes": [
+    "PLAIN",
+    "TWILL",
+    "SATIN",
+    "JACQUARD",
+    "DOBBY",
+    "CREPE",
+    "KNIT",
+    "NON_WOVEN",
+    "OTHER"
+  ],
+  "sorts": [
+    "relevance",
+    "popular",
+    "newest",
+    "price_asc",
+    "price_desc"
+  ],
+  "policy": {
+    "freeShippingThreshold": 999,
+    "standardShipping": 79,
+    "swatchShipping": 40,
+    "returnWindowDays": 7,
+    "maxSwatchesPerOrder": 5
+  }
+}

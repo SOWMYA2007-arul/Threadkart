@@ -1,0 +1,21 @@
+# Keep the build context small and free of secrets. Images build from source + lockfile only.
+**/node_modules
+**/dist
+**/.env
+**/.env.*
+!**/.env.example
+**/*.log
+**/.DS_Store
+.git
+.github
+docs
+e2e/test-results
+e2e/playwright-report
+backend/uploads
+ai-service
+**/__pycache__
+**/.pytest_cache
+**/.ruff_cache
+**/.venv
+**/coverage
+.secrets.baseline

@@ -1,0 +1,178 @@
+{"q": "floral cotton fabric", "gold": "floral cotton", "split": "DEV"}
+{"q": "cotton with flowers print", "gold": "floral cotton", "split": "TEST"}
+{"q": "phool print suti kapda", "gold": "floral cotton", "split": "DEV"}
+{"q": "floral print cotton", "gold": "floral cotton", "split": "TEST"}
+{"q": "cotton flower print", "gold": "floral cotton", "split": "DEV"}
+{"q": "flower printed cotton material", "gold": "floral cotton", "split": "TEST"}
+{"q": "cotton floral kurti fabric", "gold": "floral cotton", "split": "DEV"}
+{"q": "florel cotton", "gold": "floral cotton", "split": "TEST"}
+{"q": "floral cotton for summer dress", "gold": "floral cotton", "split": "DEV"}
+{"q": "blue floral cotton", "gold": "floral cotton", "split": "TEST"}
+{"q": "floral print fabric", "gold": "floral prints (any fabric)", "split": "DEV"}
+{"q": "floral design cloth", "gold": "floral prints (any fabric)", "split": "TEST"}
+{"q": "floral fabric online", "gold": "floral prints (any fabric)", "split": "DEV"}
+{"q": "printed floral dress material", "gold": "floral prints (any fabric)", "split": "TEST"}
+{"q": "flowery print material", "gold": "floral prints (any fabric)", "split": "DEV"}
+{"q": "flower print", "gold": "floral prints (any fabric)", "split": "TEST"}
+{"q": "cotlin fabric", "gold": "cotton linen blend", "split": "DEV"}
+{"q": "kotton linen", "gold": "cotton linen blend", "split": "TEST"}
+{"q": "cotton linen", "gold": "cotton linen blend", "split": "DEV"}
+{"q": "cotton linen blend for shirts", "gold": "cotton linen blend", "split": "TEST"}
+{"q": "linen cotton blend", "gold": "cotton linen blend", "split": "DEV"}
+{"q": "cotton and linen", "gold": "cotton linen blend", "split": "TEST"}
+{"q": "cotton linen fabric", "gold": "cotton linen blend", "split": "DEV"}
+{"q": "linen cotton mix fabric", "gold": "cotton linen blend", "split": "TEST"}
+{"q": "suti kapda", "gold": "cotton (plain fibre)", "split": "DEV"}
+{"q": "cotton material per meter", "gold": "cotton (plain fibre)", "split": "TEST"}
+{"q": "white cotton fabric", "gold": "cotton (plain fibre)", "split": "DEV"}
+{"q": "soft cotton", "gold": "cotton (plain fibre)", "split": "TEST"}
+{"q": "cotton fabric", "gold": "cotton (plain fibre)", "split": "DEV"}
+{"q": "pure cotton cloth", "gold": "cotton (plain fibre)", "split": "TEST"}
+{"q": "cottn fabric", "gold": "cotton (plain fibre)", "split": "DEV"}
+{"q": "100 percent cotton", "gold": "cotton (plain fibre)", "split": "TEST"}
+{"q": "cotton for kurti", "gold": "cotton (plain fibre)", "split": "DEV"}
+{"q": "resham kapda", "gold": "silk", "split": "DEV"}
+{"q": "silk fabric per meter", "gold": "silk", "split": "TEST"}
+{"q": "pure silk fabric", "gold": "silk", "split": "DEV"}
+{"q": "silk for saree", "gold": "silk", "split": "TEST"}
+{"q": "slik fabric", "gold": "silk", "split": "DEV"}
+{"q": "silk material", "gold": "silk", "split": "TEST"}
+{"q": "silk cloth", "gold": "silk", "split": "DEV"}
+{"q": "red silk", "gold": "silk", "split": "TEST"}
+{"q": "environment friendly cotton cloth", "gold": "sustainable cotton (organic / eco)", "split": "DEV"}
+{"q": "organic cotton", "gold": "sustainable cotton (organic / eco)", "split": "TEST"}
+{"q": "eco friendly cotton", "gold": "sustainable cotton (organic / eco)", "split": "DEV"}
+{"q": "sustainable cotton fabric", "gold": "sustainable cotton (organic / eco)", "split": "TEST"}
+{"q": "organic cotton cloth", "gold": "sustainable cotton (organic / eco)", "split": "DEV"}
+{"q": "gots organic cotton", "gold": "sustainable cotton (organic / eco)", "split": "TEST"}
+{"q": "certified organic cotton", "gold": "sustainable cotton (organic / eco)", "split": "DEV"}
+{"q": "organic cotton fabric", "gold": "sustainable cotton (organic / eco)", "split": "TEST"}
+{"q": "organic cotton for baby clothes", "gold": "sustainable cotton (organic / eco)", "split": "DEV"}
+{"q": "orgainc cotton", "gold": "sustainable cotton (organic / eco)", "split": "TEST"}
+{"q": "bamboo fabric", "gold": "bamboo", "split": "DEV"}
+{"q": "bambo fabric", "gold": "bamboo", "split": "TEST"}
+{"q": "bamboo material", "gold": "bamboo", "split": "DEV"}
+{"q": "bamboo fibre cloth", "gold": "bamboo", "split": "TEST"}
+{"q": "bamboo fabric for towels", "gold": "bamboo", "split": "DEV"}
+{"q": "tencel lyocell", "gold": "tencel / lyocell", "split": "DEV"}
+{"q": "lyocell fabric", "gold": "tencel / lyocell", "split": "TEST"}
+{"q": "tencel fabric", "gold": "tencel / lyocell", "split": "DEV"}
+{"q": "lyocel material", "gold": "tencel / lyocell", "split": "TEST"}
+{"q": "tencel for shirts", "gold": "tencel / lyocell", "split": "DEV"}
+{"q": "hemp cloth", "gold": "hemp", "split": "DEV"}
+{"q": "hemp fabric", "gold": "hemp", "split": "TEST"}
+{"q": "hemp material online", "gold": "hemp", "split": "DEV"}
+{"q": "banarasi brocade", "gold": "banarasi", "split": "DEV"}
+{"q": "banarsi silk", "gold": "banarasi", "split": "TEST"}
+{"q": "varanasi silk saree", "gold": "banarasi", "split": "DEV"}
+{"q": "banarasi silk saree", "gold": "banarasi", "split": "TEST"}
+{"q": "benarasi saree fabric", "gold": "banarasi", "split": "DEV"}
+{"q": "banaras silk", "gold": "banarasi", "split": "TEST"}
+{"q": "pure banarasi fabric", "gold": "banarasi", "split": "DEV"}
+{"q": "lucknowi chikan", "gold": "chikankari", "split": "DEV"}
+{"q": "chikenkari cotton", "gold": "chikankari", "split": "TEST"}
+{"q": "chikan work fabric", "gold": "chikankari", "split": "DEV"}
+{"q": "chikankari fabric", "gold": "chikankari", "split": "TEST"}
+{"q": "chikankari kurta material", "gold": "chikankari", "split": "DEV"}
+{"q": "georgette fabric", "gold": "georgette", "split": "DEV"}
+{"q": "georgette material for saree", "gold": "georgette", "split": "TEST"}
+{"q": "pure georgette", "gold": "georgette", "split": "DEV"}
+{"q": "black georgette", "gold": "georgette", "split": "TEST"}
+{"q": "georgett dupatta fabric", "gold": "georgette", "split": "DEV"}
+{"q": "jorjet", "gold": "georgette", "split": "TEST"}
+{"q": "floral print georgette saree fabric", "gold": "floral georgette", "split": "DEV"}
+{"q": "georgette flower print", "gold": "floral georgette", "split": "TEST"}
+{"q": "floral georgette", "gold": "floral georgette", "split": "DEV"}
+{"q": "chiffon saree material", "gold": "chiffon", "split": "DEV"}
+{"q": "chifon dupatta", "gold": "chiffon", "split": "TEST"}
+{"q": "shiffon", "gold": "chiffon", "split": "DEV"}
+{"q": "chiffon fabric", "gold": "chiffon", "split": "TEST"}
+{"q": "lenin shirting", "gold": "linen", "split": "DEV"}
+{"q": "linen fabric", "gold": "linen", "split": "TEST"}
+{"q": "linen material per metre", "gold": "linen", "split": "DEV"}
+{"q": "linen for shirts", "gold": "linen", "split": "TEST"}
+{"q": "flax fabric", "gold": "linen", "split": "DEV"}
+{"q": "pure linen", "gold": "linen", "split": "TEST"}
+{"q": "viscose material", "gold": "rayon / viscose", "split": "DEV"}
+{"q": "rayon cloth", "gold": "rayon / viscose", "split": "TEST"}
+{"q": "rayon fabric", "gold": "rayon / viscose", "split": "DEV"}
+{"q": "modal fabric", "gold": "rayon / viscose", "split": "TEST"}
+{"q": "viscose rayon", "gold": "rayon / viscose", "split": "DEV"}
+{"q": "denim fabric", "gold": "denim", "split": "DEV"}
+{"q": "denim cloth", "gold": "denim", "split": "TEST"}
+{"q": "blue denim", "gold": "denim", "split": "DEV"}
+{"q": "denim material for jeans", "gold": "denim", "split": "TEST"}
+{"q": "velvet fabric", "gold": "velvet", "split": "DEV"}
+{"q": "velvat fabric", "gold": "velvet", "split": "TEST"}
+{"q": "velvet material for blouse", "gold": "velvet", "split": "DEV"}
+{"q": "velvet for winter", "gold": "velvet", "split": "TEST"}
+{"q": "kalamkari dupatta material", "gold": "kalamkari", "split": "DEV"}
+{"q": "kalamkari cotton", "gold": "kalamkari", "split": "TEST"}
+{"q": "kalamkari print", "gold": "kalamkari", "split": "DEV"}
+{"q": "kalamkari fabric", "gold": "kalamkari", "split": "TEST"}
+{"q": "ajrak fabric", "gold": "ajrakh", "split": "DEV"}
+{"q": "ajrakh block print", "gold": "ajrakh", "split": "TEST"}
+{"q": "ajrakh cotton fabric", "gold": "ajrakh", "split": "DEV"}
+{"q": "ajrakh print", "gold": "ajrakh", "split": "TEST"}
+{"q": "bandini material", "gold": "bandhani", "split": "DEV"}
+{"q": "bandhej print", "gold": "bandhani", "split": "TEST"}
+{"q": "bandhani fabric", "gold": "bandhani", "split": "DEV"}
+{"q": "bandhani dupatta", "gold": "bandhani", "split": "TEST"}
+{"q": "ikat cotton", "gold": "ikat", "split": "DEV"}
+{"q": "ikat fabric", "gold": "ikat", "split": "TEST"}
+{"q": "pochampally ikat", "gold": "ikat", "split": "DEV"}
+{"q": "block printed cotton", "gold": "block print (generic)", "split": "DEV"}
+{"q": "sanganeri print", "gold": "block print (generic)", "split": "TEST"}
+{"q": "jaipuri block print", "gold": "block print (generic)", "split": "DEV"}
+{"q": "hand block print fabric", "gold": "block print (generic)", "split": "TEST"}
+{"q": "khadi fabric", "gold": "khadi", "split": "DEV"}
+{"q": "handspun khadi", "gold": "khadi", "split": "TEST"}
+{"q": "khadi cotton", "gold": "khadi", "split": "DEV"}
+{"q": "khaadi cloth", "gold": "khadi", "split": "TEST"}
+{"q": "soft mulmul", "gold": "mulmul", "split": "DEV"}
+{"q": "mulmul for summer", "gold": "mulmul", "split": "TEST"}
+{"q": "malmal fabric", "gold": "mulmul", "split": "DEV"}
+{"q": "mulmul cotton", "gold": "mulmul", "split": "TEST"}
+{"q": "pinstripe fabric", "gold": "striped", "split": "DEV"}
+{"q": "stripes material", "gold": "striped", "split": "TEST"}
+{"q": "striped fabric", "gold": "striped", "split": "DEV"}
+{"q": "stripe print cloth", "gold": "striped", "split": "TEST"}
+{"q": "striped cotton", "gold": "striped cotton shirting", "split": "DEV"}
+{"q": "cotton stripes for shirt", "gold": "striped cotton shirting", "split": "TEST"}
+{"q": "striped cotton shirting", "gold": "striped cotton shirting", "split": "DEV"}
+{"q": "checks material", "gold": "checks", "split": "DEV"}
+{"q": "plaid fabric", "gold": "checks", "split": "TEST"}
+{"q": "gingham check", "gold": "checks", "split": "DEV"}
+{"q": "checked fabric", "gold": "checks", "split": "TEST"}
+{"q": "polka dot fabric", "gold": "polka dots", "split": "DEV"}
+{"q": "dotted print fabric", "gold": "polka dots", "split": "TEST"}
+{"q": "polka dots material", "gold": "polka dots", "split": "DEV"}
+{"q": "embroidered fabric", "gold": "embroidered", "split": "DEV"}
+{"q": "embroidery work cloth", "gold": "embroidered", "split": "TEST"}
+{"q": "aari work fabric", "gold": "embroidered", "split": "DEV"}
+{"q": "blackout curtain material", "gold": "blackout curtain fabric", "split": "DEV"}
+{"q": "blackout fabric", "gold": "blackout curtain fabric", "split": "TEST"}
+{"q": "black out curtain cloth", "gold": "blackout curtain fabric", "split": "DEV"}
+{"q": "kurta cloth", "gold": "kurta fabric (any)", "split": "DEV"}
+{"q": "fabric for kurta stitching", "gold": "kurta fabric (any)", "split": "TEST"}
+{"q": "material for kurtis", "gold": "kurta fabric (any)", "split": "DEV"}
+{"q": "kurti fabric", "gold": "kurta fabric (any)", "split": "TEST"}
+{"q": "maroon cloth", "gold": "red (any fabric)", "split": "DEV"}
+{"q": "red fabric", "gold": "red (any fabric)", "split": "TEST"}
+{"q": "red colour material", "gold": "red (any fabric)", "split": "DEV"}
+{"q": "satin silk", "gold": "satin", "split": "DEV"}
+{"q": "satin fabric", "gold": "satin", "split": "TEST"}
+{"q": "satin material for nightwear", "gold": "satin", "split": "DEV"}
+{"q": "crepe fabric", "gold": "crepe", "split": "DEV"}
+{"q": "crepe material", "gold": "crepe", "split": "TEST"}
+{"q": "french crepe", "gold": "crepe", "split": "DEV"}
+{"q": "net fabric", "gold": "net", "split": "DEV"}
+{"q": "net material for lehenga", "gold": "net", "split": "TEST"}
+{"q": "soft net", "gold": "net", "split": "DEV"}
+{"q": "pashmina fabric", "gold": "wool", "split": "DEV"}
+{"q": "woollen fabric", "gold": "wool", "split": "TEST"}
+{"q": "wool material for coat", "gold": "wool", "split": "DEV"}
+{"q": "tweed fabric", "gold": "wool", "split": "TEST"}
+{"q": "kanjeevaram silk", "gold": "kanjivaram", "split": "DEV"}
+{"q": "kanjivaram silk", "gold": "kanjivaram", "split": "TEST"}
+{"q": "kanchipuram saree fabric", "gold": "kanjivaram", "split": "DEV"}

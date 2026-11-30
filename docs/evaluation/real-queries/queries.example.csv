@@ -1,0 +1,3 @@
+query_id,file,split,relevant_slugs,text_description,notes
+q001,q001.jpg,tune,indigo-block-print-cotton;sanganeri-hand-block-print-cotton,indigo block print cotton,phone photo of a printed cotton at home; first slug = closest match
+q002,q002.jpg,test,checked-washed-linen,blue checked linen,screen photo of the catalogue picture (exact-item test)

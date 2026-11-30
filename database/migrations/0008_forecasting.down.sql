@@ -1,0 +1,10 @@
+DROP TABLE IF EXISTS forecast_product_summaries;
+DELETE FROM forecast_results WHERE variant_id IS NULL;
+DROP INDEX IF EXISTS forecast_results_product_idx;
+DROP INDEX IF EXISTS forecast_results_series_uq;
+DROP INDEX IF EXISTS forecast_results_product_uq;
+DROP INDEX IF EXISTS forecast_results_variant_uq;
+ALTER TABLE forecast_results DROP CONSTRAINT IF EXISTS forecast_results_one_subject_chk;
+ALTER TABLE forecast_results DROP COLUMN series_key, DROP COLUMN product_id;
+ALTER TABLE forecast_results ALTER COLUMN variant_id SET NOT NULL;
+ALTER TABLE forecast_results ADD CONSTRAINT forecast_results_unique UNIQUE (run_id, variant_id, forecast_date);
